@@ -1,0 +1,5 @@
+# Training uses the same transformer stack as runtime.
+-r requirements-lock.txt
+
+# Required only when rebuilding ICD-10 data from the source PDF.
+pypdf==6.14.2

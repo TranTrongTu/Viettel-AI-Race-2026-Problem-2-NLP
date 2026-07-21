@@ -1,0 +1,758 @@
+Mã: 0006
+Nội dung:
+BN nữ, 68 tuổi, tiền sử suy tim mạn, nhập viện vì khó thở khi gắng sức tăng dần 5 ngày, kèm phù hai chi dưới ấn lõm. Khai thác thêm ghi nhận mệt mỏi, giảm khả năng gắng sức, ngủ phải kê cao gối. Không đau ngực, không sốt. Khám: ran ẩm hai đáy phổi, TM cổ nổi. Chẩn đoán: suy tim mất bù cấp. Xử trí: furosemide 40mg TMC x2 lần/ngày, theo dõi cân nặng và lượng nước tiểu. Cận lâm sàng: NT-proBNP tăng cao 8500 pg/mL (bt <300), siêu âm tim ghi nhận EF giảm còn 35%, giãn buồng thất trái. Mẹ BN có tiền sử suy tim, mất năm 70 tuổi. Kế hoạch: hội chẩn tim mạch, cân nhắc tối ưu hoá điều trị nội khoa, tái khám sau 1 tuần.
+
+Thực thể:
+- "khó thở khi gắng sức" | TRIỆU_CHỨNG | assertion: PRESENT
+- "phù hai chi dưới" | TRIỆU_CHỨNG | assertion: PRESENT
+- "mệt mỏi" | TRIỆU_CHỨNG | assertion: PRESENT
+- "đau ngực" | TRIỆU_CHỨNG | assertion: ABSENT
+- "sốt" | TRIỆU_CHỨNG | assertion: ABSENT
+- "suy tim mất bù cấp" | CHẨN_ĐOÁN | assertion: PRESENT | ICD-10: needs_expert_review
+- "suy tim" | CHẨN_ĐOÁN | assertion: FAMILY | ICD-10: needs_expert_review
+- "furosemide 40mg" | THUỐC | assertion: PRESENT | RxNorm: needs_expert_review
+- "NT-proBNP" | TÊN_XÉT_NGHIỆM
+- "siêu âm tim" | TÊN_XÉT_NGHIỆM
+- "8500 pg/mL" | KẾT_QUẢ_XÉT_NGHIỆM
+- "EF giảm còn 35%" | KẾT_QUẢ_XÉT_NGHIỆM
+
+Provenance draft:
+- template_family: cardio_progress_note_hf_decomp
+- document_style: progress note (bệnh án tiến triển)
+- concept_families: [heart_failure, diuretic_therapy, cardiac_biomarker, echocardiography]
+- generation_status: llm_assisted_draft
+
+---
+
+Mã: 0007
+Nội dung:
+TÓM TẮT XUẤT VIỆN
+Bệnh nhân nam, 72 tuổi, nhập viện do đột ngột yếu nửa người trái và nói khó xuất hiện lúc 6h sáng. Gia đình phát hiện méo miệng kèm theo. Tiền sử: rung nhĩ, đã ngưng thuốc kháng đông tự ý cách đây 2 tháng. Khám lúc nhập viện: sức cơ tay trái 2/5, chân trái 3/5. Không rối loạn ý thức, không co giật. CT sọ não không cản quang: chưa thấy xuất huyết. MRI não sau đó cho thấy vùng nhồi máu cấp ở động mạch não giữa phải, kích thước khoảng 3x2cm. Chẩn đoán: nhồi máu não cấp vùng động mạch não giữa phải. Xử trí: aspirin 100mg uống 1 viên/ngày, phục hồi chức năng sớm. Cha bệnh nhân từng bị đột quỵ năm 65 tuổi. Xuất viện với hẹn tái khám thần kinh sau 2 tuần, tiếp tục vật lý trị liệu tại nhà.
+
+Thực thể:
+- "yếu nửa người trái" | TRIỆU_CHỨNG | assertion: PRESENT
+- "nói khó" | TRIỆU_CHỨNG | assertion: PRESENT
+- "méo miệng" | TRIỆU_CHỨNG | assertion: PRESENT
+- "rối loạn ý thức" | TRIỆU_CHỨNG | assertion: ABSENT
+- "co giật" | TRIỆU_CHỨNG | assertion: ABSENT
+- "nhồi máu não cấp vùng động mạch não giữa phải" | CHẨN_ĐOÁN | assertion: PRESENT | ICD-10: needs_expert_review
+- "đột quỵ" | CHẨN_ĐOÁN | assertion: FAMILY | ICD-10: needs_expert_review
+- "aspirin 100mg" | THUỐC | assertion: PRESENT | RxNorm: needs_expert_review
+- "CT sọ não" | TÊN_XÉT_NGHIỆM
+- "MRI não" | TÊN_XÉT_NGHIỆM
+- "chưa thấy xuất huyết" | KẾT_QUẢ_XÉT_NGHIỆM
+- "vùng nhồi máu cấp ở động mạch não giữa phải, kích thước khoảng 3x2cm" | KẾT_QUẢ_XÉT_NGHIỆM
+
+Provenance draft:
+- template_family: neuro_discharge_summary_stroke
+- document_style: discharge summary (tóm tắt xuất viện)
+- concept_families: [ischemic_stroke, antiplatelet_therapy, neuroimaging, family_stroke_history]
+- generation_status: llm_assisted_draft
+
+---
+
+Mã: 0008
+Nội dung:
+BN nam 45t, đau thượng vị âm ỉ 3 ngày nay, tăng lên sau ăn, kèm nôn ra máu đỏ tươi lượng ít sáng nay. Ghi nhận thêm đi cầu phân đen 2 lần. Không sốt, không đau ngực. Tiền sử: uống rượu bia thường xuyên, có dùng NSAID tự mua giảm đau khớp gối 1 tuần trước. Khám: da niêm nhạt, ấn đau thượng vị, không đề kháng. XN: Hb 9.2 g/dL (giảm so với bt), công thức máu ghi nhận thiếu máu đẳng sắc đẳng bào. Nội soi dạ dày cấp cứu phát hiện ổ loét bờ cong nhỏ kích thước 1cm, Forrest IIb. Chẩn đoán: viêm loét dạ dày tá tràng biến chứng xuất huyết tiêu hóa. Xử trí: pantoprazole 40mg TMC, sau đó truyền duy trì, theo dõi sinh hiệu và Hb mỗi 6h. Anh trai BN có tiền sử loét dạ dày.
+
+Thực thể:
+- "đau thượng vị âm ỉ" | TRIỆU_CHỨNG | assertion: PRESENT
+- "nôn ra máu đỏ tươi" | TRIỆU_CHỨNG | assertion: PRESENT
+- "đi cầu phân đen" | TRIỆU_CHỨNG | assertion: PRESENT
+- "sốt" | TRIỆU_CHỨNG | assertion: ABSENT
+- "đau ngực" | TRIỆU_CHỨNG | assertion: ABSENT
+- "viêm loét dạ dày tá tràng biến chứng xuất huyết tiêu hóa" | CHẨN_ĐOÁN | assertion: PRESENT | ICD-10: needs_expert_review
+- "loét dạ dày" | CHẨN_ĐOÁN | assertion: FAMILY | ICD-10: needs_expert_review
+- "pantoprazole 40mg" | THUỐC | assertion: PRESENT | RxNorm: needs_expert_review
+- "Hb" | TÊN_XÉT_NGHIỆM
+- "công thức máu" | TÊN_XÉT_NGHIỆM
+- "Nội soi dạ dày" | TÊN_XÉT_NGHIỆM
+- "9.2 g/dL (giảm so với bt)" | KẾT_QUẢ_XÉT_NGHIỆM
+- "thiếu máu đẳng sắc đẳng bào" | KẾT_QUẢ_XÉT_NGHIỆM
+- "ổ loét bờ cong nhỏ kích thước 1cm, Forrest IIb" | KẾT_QUẢ_XÉT_NGHIỆM
+
+Provenance draft:
+- template_family: gi_er_note_upper_gi_bleed
+- document_style: emergency note (ghi nhận cấp cứu)
+- concept_families: [peptic_ulcer, upper_gi_bleeding, ppi_therapy, endoscopy]
+- generation_status: llm_assisted_draft
+
+---
+
+Mã: 0009
+Nội dung:
+Trẻ nam, 4 tuổi, đến khám vì ho có đàm và sốt cao 39.5°C kéo dài 3 ngày. Mẹ cho biết bé thở nhanh, rút lõm lồng ngực nhẹ khi quan sát ở nhà. Không nôn ói, không tiêu chảy. Khám: nhịp thở 42 lần/phút, nghe phổi có ran nổ đáy phổi phải. SpO2 đo được 96% khí trời. X-quang phổi: hình ảnh đông đặc thùy dưới phổi phải phù hợp viêm phổi thùy. CRP 45 mg/L (tăng). Chẩn đoán: viêm phổi cộng đồng thùy dưới phổi phải. Kê đơn: amoxicillin 250mg/5ml, liều 90mg/kg/ngày chia 2 lần, uống trong 7 ngày. Dặn dò tái khám sau 48h nếu không cải thiện, theo dõi sát dấu hiệu suy hô hấp.
+
+Thực thể:
+- "ho có đàm" | TRIỆU_CHỨNG | assertion: PRESENT
+- "sốt cao 39.5°C" | TRIỆU_CHỨNG | assertion: PRESENT
+- "thở nhanh" | TRIỆU_CHỨNG | assertion: PRESENT
+- "rút lõm lồng ngực nhẹ" | TRIỆU_CHỨNG | assertion: PRESENT
+- "nôn ói" | TRIỆU_CHỨNG | assertion: ABSENT
+- "tiêu chảy" | TRIỆU_CHỨNG | assertion: ABSENT
+- "viêm phổi cộng đồng thùy dưới phổi phải" | CHẨN_ĐOÁN | assertion: PRESENT | ICD-10: needs_expert_review
+- "amoxicillin 250mg/5ml" | THUỐC | assertion: PRESENT | RxNorm: needs_expert_review
+- "SpO2" | TÊN_XÉT_NGHIỆM
+- "X-quang phổi" | TÊN_XÉT_NGHIỆM
+- "CRP" | TÊN_XÉT_NGHIỆM
+- "96% khí trời" | KẾT_QUẢ_XÉT_NGHIỆM
+- "hình ảnh đông đặc thùy dưới phổi phải phù hợp viêm phổi thùy" | KẾT_QUẢ_XÉT_NGHIỆM
+- "45 mg/L (tăng)" | KẾT_QUẢ_XÉT_NGHIỆM
+
+Provenance draft:
+- template_family: peds_outpatient_pneumonia
+- document_style: outpatient pediatric note (khám ngoại trú nhi)
+- concept_families: [community_acquired_pneumonia, antibiotic_therapy, chest_imaging, inflammatory_marker]
+- generation_status: llm_assisted_draft
+
+---
+
+Mã: 0010
+Nội dung:
+Thai phụ 29 tuổi, thai 26 tuần, tái khám nội tiết sau nghiệm pháp dung nạp glucose bất thường tuần trước. Khai thác triệu chứng: khát nước nhiều hơn bình thường, tiểu đêm 3-4 lần, không nhìn mờ, không tê bì tay chân. Tiền sử gia đình: mẹ và chị gái đều mắc đái tháo đường. Xét nghiệm glucose máu đói 102 mg/dL, glucose 2h sau uống 75g glucose là 168 mg/dL (vượt ngưỡng chẩn đoán). HbA1c 5.7%, trong giới hạn bình thường. Chẩn đoán: đái tháo đường thai kỳ. Dù đã điều chỉnh chế độ ăn 1 tuần, đường huyết sau ăn vẫn cao, quyết định khởi động insulin tác dụng nhanh trước bữa ăn, liều khởi đầu 4 đơn vị mỗi bữa chính. Tư vấn tự theo dõi đường huyết tại nhà, hẹn tái khám 2 tuần.
+
+Thực thể:
+- "khát nước nhiều hơn bình thường" | TRIỆU_CHỨNG | assertion: PRESENT
+- "tiểu đêm 3-4 lần" | TRIỆU_CHỨNG | assertion: PRESENT
+- "nhìn mờ" | TRIỆU_CHỨNG | assertion: ABSENT
+- "tê bì tay chân" | TRIỆU_CHỨNG | assertion: ABSENT
+- "đái tháo đường thai kỳ" | CHẨN_ĐOÁN | assertion: PRESENT | ICD-10: needs_expert_review
+- "đái tháo đường" | CHẨN_ĐOÁN | assertion: FAMILY | ICD-10: needs_expert_review
+- "insulin tác dụng nhanh" | THUỐC | assertion: PRESENT | RxNorm: needs_expert_review
+- "glucose máu đói" | TÊN_XÉT_NGHIỆM
+- "glucose 2h sau uống 75g glucose" | TÊN_XÉT_NGHIỆM
+- "HbA1c" | TÊN_XÉT_NGHIỆM
+- "102 mg/dL" | KẾT_QUẢ_XÉT_NGHIỆM
+- "168 mg/dL (vượt ngưỡng chẩn đoán)" | KẾT_QUẢ_XÉT_NGHIỆM
+- "5.7%, trong giới hạn bình thường" | KẾT_QUẢ_XÉT_NGHIỆM
+
+Provenance draft:
+- template_family: endo_followup_gestational_diabetes
+- document_style: specialist follow-up note (tái khám chuyên khoa)
+- concept_families: [gestational_diabetes, insulin_therapy, glucose_tolerance_test, family_diabetes_history]
+- generation_status: llm_assisted_draft
+
+Mã: 0011
+
+Nội dung:
+Khám tim mạch – ghi nhận tại phòng theo dõi:
+Nam 47 tuổi vào viện vì hồi hộp đánh trống ngực xuất hiện đột ngột khi đang nghỉ, kèm khó thở nhẹ và cảm giác choáng váng thoáng qua. Người bệnh không đau ngực, không ngất. Anh kể từng có một đợt viêm cơ tim cách đây 8 năm, đã điều trị ổn; chị ruột từng được chẩn đoán cuồng nhĩ trước 50 tuổi. Mạch không đều 138 lần/phút, HA 118/72 mmHg. Điện tâm đồ 12 chuyển đạo cho thấy nhịp nhanh QRS hẹp, không thấy sóng P rõ, tần số thất 136 lần/phút. Kali máu là 3,7 mmol/L. Nhận định hiện tại phù hợp rung nhĩ kịch phát. Sau khi trao đổi chống chỉ định, kê bisoprolol 2,5 mg viên nén uống mỗi sáng, theo dõi mạch tại nhà; dặn tái khám sớm nếu tình trạng bất thường kéo dài.
+
+Thực thể:
+
+* "hồi hộp đánh trống ngực" | TRIỆU_CHỨNG
+* "khó thở nhẹ" | TRIỆU_CHỨNG
+* "choáng váng thoáng qua" | TRIỆU_CHỨNG
+* "đau ngực" | TRIỆU_CHỨNG | assertion: isNegated
+* "ngất" | TRIỆU_CHỨNG | assertion: isNegated
+* "viêm cơ tim" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "cuồng nhĩ" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "Mạch không đều" | TRIỆU_CHỨNG
+* "Điện tâm đồ 12 chuyển đạo" | TÊN_XÉT_NGHIỆM
+* "nhịp nhanh QRS hẹp, không thấy sóng P rõ, tần số thất 136 lần/phút" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Kali máu" | TÊN_XÉT_NGHIỆM
+* "3,7 mmol/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "rung nhĩ kịch phát" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "bisoprolol 2,5 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: cardio_rhythm_observation_draft
+* document_style: ghi nhận theo dõi tim mạch dạng tường thuật
+* concept_families: [rối loạn nhịp, triệu chứng tim-phổi, điện tâm đồ, điện giải, chẹn beta]
+* generation_status: llm_assisted_draft
+
+Mã: 0012
+
+Nội dung:
+Neurology consult, 14:20. Nữ 29 tuổi mô tả đau đầu giật theo nhịp ở nửa đầu phải, tăng khi leo cầu thang, đi cùng buồn nôn và sợ ánh sáng. Trước cơn khoảng 15 phút, bệnh nhân thấy các đường zíc-zắc sáng ở thị trường trái; hiện không yếu tay chân, không nói khó. Mẹ bệnh nhân có nhiều đợt đau đầu tương tự từ thời trẻ. Khám thần kinh không ghi nhận dấu khu trú. CT sọ não không cản quang: không xuất huyết nội sọ cấp, không hiệu ứng choán chỗ. Điểm HIT-6 đạt 64/78. Tổng hợp bệnh sử và kết quả khám hướng đến migraine có aura. Kế hoạch: dùng sumatriptan 50 mg viên nén ngay khi khởi phát cơn, tối đa theo hướng dẫn của bác sĩ; ghi nhật ký tần suất và yếu tố khởi phát. Hẹn tái đánh giá sau 2 tuần để xem đáp ứng và nhu cầu điều trị dự phòng.
+
+Thực thể:
+
+* "đau đầu giật theo nhịp ở nửa đầu phải" | TRIỆU_CHỨNG
+* "buồn nôn" | TRIỆU_CHỨNG
+* "sợ ánh sáng" | TRIỆU_CHỨNG
+* "các đường zíc-zắc sáng ở thị trường trái" | TRIỆU_CHỨNG
+* "yếu tay chân" | TRIỆU_CHỨNG | assertion: isNegated
+* "nói khó" | TRIỆU_CHỨNG | assertion: isNegated
+* "đau đầu tương tự" | TRIỆU_CHỨNG | assertion: isFamily
+* "dấu khu trú" | TRIỆU_CHỨNG | assertion: isNegated
+* "CT sọ não không cản quang" | TÊN_XÉT_NGHIỆM
+* "không xuất huyết nội sọ cấp, không hiệu ứng choán chỗ" | KẾT_QUẢ_XÉT_NGHIỆM
+* "HIT-6" | TÊN_XÉT_NGHIỆM
+* "64/78" | KẾT_QUẢ_XÉT_NGHIỆM
+* "migraine có aura" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "sumatriptan 50 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: neuro_headache_consult_draft
+* document_style: consult note mixed Vietnamese-English
+* concept_families: [đau đầu nguyên phát, aura thị giác, dấu thần kinh khu trú, CT sọ não, triptan]
+* generation_status: llm_assisted_draft
+
+Mã: 0013
+
+Nội dung:
+Tóm tắt ra viện – Thận tiết niệu:
+Nữ 34 tuổi nhập khoa sau 2 ngày tiểu buốt, tiểu gắt và đau hông lưng trái, kèm rét run về đêm. Bệnh nhân không nôn, không bí tiểu. Tiền sử sỏi niệu quản trái năm 2021, đã tán sỏi; cha đang theo dõi bệnh thận mạn. Khi vào viện, ấn vùng hông lưng trái đau. Tổng phân tích nước tiểu ghi nhận bạch cầu niệu 3+, nitrit dương tính. Cấy nước tiểu mọc Escherichia coli 10^5 CFU/mL; kháng sinh đồ cho thấy còn nhạy với thuốc được chọn khi ra viện. Siêu âm hệ niệu không thấy ứ nước. Chẩn đoán khi ra viện: viêm thận-bể thận cấp bên trái. Người bệnh ổn định, hết rét run, giảm rõ đau hông lưng trái. Đơn thuốc gồm cefuroxime 500 mg viên nén, uống 1 viên mỗi 12 giờ đủ 7 ngày; uống nước theo nhu cầu và tái khám nếu triệu chứng không giảm.
+
+Thực thể:
+
+* "tiểu buốt" | TRIỆU_CHỨNG
+* "tiểu gắt" | TRIỆU_CHỨNG
+* "đau hông lưng trái" | TRIỆU_CHỨNG
+* "rét run" | TRIỆU_CHỨNG
+* "nôn" | TRIỆU_CHỨNG | assertion: isNegated
+* "bí tiểu" | TRIỆU_CHỨNG | assertion: isNegated
+* "sỏi niệu quản trái" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "bệnh thận mạn" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "ấn vùng hông lưng trái đau" | TRIỆU_CHỨNG
+* "Tổng phân tích nước tiểu" | TÊN_XÉT_NGHIỆM
+* "bạch cầu niệu 3+, nitrit dương tính" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Cấy nước tiểu" | TÊN_XÉT_NGHIỆM
+* "Escherichia coli 10^5 CFU/mL" | KẾT_QUẢ_XÉT_NGHIỆM
+* "kháng sinh đồ" | TÊN_XÉT_NGHIỆM
+* "còn nhạy với thuốc được chọn khi ra viện" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Siêu âm hệ niệu" | TÊN_XÉT_NGHIỆM
+* "không thấy ứ nước" | KẾT_QUẢ_XÉT_NGHIỆM
+* "viêm thận-bể thận cấp bên trái" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "rét run" | TRIỆU_CHỨNG | assertion: isNegated
+* "đau hông lưng trái" | TRIỆU_CHỨNG
+* "cefuroxime 500 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: uro_nephro_discharge_draft
+* document_style: tóm tắt ra viện theo diễn tiến
+* concept_families: [nhiễm khuẩn tiết niệu trên, triệu chứng đường tiểu, vi sinh, siêu âm hệ niệu, cephalosporin]
+* generation_status: llm_assisted_draft
+
+Mã: 0014
+
+Nội dung:
+S: Nam 63 tuổi than đau rát như bỏng ở mạn sườn phải 3 ngày, sau đó xuất hiện mụn nước thành chùm. Ngứa nhẹ, không sốt, không đau mắt. Trước đây từng thủy đậu lúc nhỏ; vợ bệnh nhân đang điều trị vảy nến.
+O: Dải ban đỏ kèm mụn nước thành chùm theo khoanh T8 bên phải, không vượt đường giữa. PCR VZV từ dịch bóng nước: dương tính. Công thức máu: bạch cầu 7,8 G/L.
+A: Hình ảnh lâm sàng và PCR VZV phù hợp zona thần kinh vùng ngực.
+P: Khởi trị valacyclovir 1 g viên nén, uống 1 viên ba lần/ngày trong 7 ngày; có thể bôi calamine lotion lớp mỏng để làm dịu da. Hướng dẫn che phủ vùng da bệnh, rửa tay sau khi chăm sóc và hạn chế tiếp xúc gần với người chưa có miễn dịch theo hướng dẫn kiểm soát lây nhiễm.
+
+Thực thể:
+
+* "đau rát như bỏng ở mạn sườn phải" | TRIỆU_CHỨNG
+* "mụn nước thành chùm" | TRIỆU_CHỨNG
+* "Ngứa nhẹ" | TRIỆU_CHỨNG
+* "sốt" | TRIỆU_CHỨNG | assertion: isNegated
+* "đau mắt" | TRIỆU_CHỨNG | assertion: isNegated
+* "thủy đậu" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "vảy nến" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "Dải ban đỏ" | TRIỆU_CHỨNG
+* "mụn nước thành chùm" | TRIỆU_CHỨNG
+* "PCR VZV" | TÊN_XÉT_NGHIỆM
+* "dương tính" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Công thức máu" | TÊN_XÉT_NGHIỆM
+* "bạch cầu 7,8 G/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "PCR VZV" | TÊN_XÉT_NGHIỆM
+* "zona thần kinh vùng ngực" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "valacyclovir 1 g viên nén" | THUỐC | RxNorm: needs_expert_review
+* "calamine lotion" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: derm_vesicular_soap_draft
+* document_style: SOAP note da liễu
+* concept_families: [tổn thương mụn nước, đau thần kinh da, VZV, huyết học, thuốc kháng virus]
+* generation_status: llm_assisted_draft
+
+Mã: 0015
+
+Nội dung:
+Psychiatry follow-up (telehealth). Sinh viên nữ 21 tuổi cho biết trong 5 tuần gần đây thường xuyên khí sắc buồn, mất hứng thú học tập, khó vào giấc và giảm tập trung; ăn uống giảm nhưng cân nặng ổn định. Bệnh nhân phủ nhận ý nghĩ tự sát, không có cơn hưng phấn kéo dài. Hai năm trước từng có một giai đoạn mất ngủ ngắn trong kỳ thi, tự hết, chưa dùng thuốc; bác ruột đã điều trị rối loạn khí sắc. PHQ-9 hôm nay 17/27, mức ảnh hưởng chức năng “rất khó khăn”. TSH huyết thanh 1,86 mIU/L. Khám trạng thái tâm thần: hợp tác, lời nói chậm vừa, tư duy mạch lạc. Đánh giá phù hợp rối loạn trầm cảm chủ yếu, giai đoạn đơn, mức độ vừa. Sau shared decision-making, bắt đầu sertraline 50 mg viên nén: uống nửa viên mỗi sáng trong 7 ngày, sau đó 1 viên mỗi sáng nếu dung nạp; hẹn đánh giá lại sau 2 tuần và dặn liên hệ sớm nếu tình trạng xấu đi rõ.
+
+Thực thể:
+
+* "khí sắc buồn" | TRIỆU_CHỨNG
+* "mất hứng thú học tập" | TRIỆU_CHỨNG
+* "khó vào giấc" | TRIỆU_CHỨNG
+* "giảm tập trung" | TRIỆU_CHỨNG
+* "ăn uống giảm" | TRIỆU_CHỨNG
+* "ý nghĩ tự sát" | TRIỆU_CHỨNG | assertion: isNegated
+* "cơn hưng phấn kéo dài" | TRIỆU_CHỨNG | assertion: isNegated
+* "mất ngủ ngắn" | TRIỆU_CHỨNG | assertion: isHistorical
+* "rối loạn khí sắc" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "PHQ-9" | TÊN_XÉT_NGHIỆM
+* "17/27, mức ảnh hưởng chức năng “rất khó khăn”" | KẾT_QUẢ_XÉT_NGHIỆM
+* "TSH huyết thanh" | TÊN_XÉT_NGHIỆM
+* "1,86 mIU/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "lời nói chậm vừa" | TRIỆU_CHỨNG
+* "rối loạn trầm cảm chủ yếu, giai đoạn đơn, mức độ vừa" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "sertraline 50 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: psychiatry_telefollowup_draft
+* document_style: telehealth follow-up note
+* concept_families: [khí sắc, giấc ngủ, nguy cơ tự sát, thang điểm tâm lý, SSRI]
+* generation_status: llm_assisted_draft
+
+Mã: 0016
+
+Nội dung:
+Phiếu hội chẩn Hô hấp, ngày điều trị thứ nhất. Nam 56 tuổi đến viện vì ho khạc đờm vàng trong 4 ngày, kèm đau ngực kiểu màng phổi bên phải và khó thở khi gắng sức. Người bệnh không ho ra máu, không lú lẫn. Tiền sử lao phổi cách đây 12 năm, đã hoàn tất điều trị; cha bệnh nhân từng mắc ung thư phổi. Khám ghi nhận nhiệt độ 38,4°C, SpO₂ 94% khi thở khí phòng và ran nổ đáy phổi phải. X-quang ngực thẳng cho thấy đám mờ phế nang khu trú vùng đáy phải, chưa ghi nhận tràn dịch màng phổi. CRP đạt 68 mg/L. Các dữ kiện hiện tại phù hợp viêm phổi cộng đồng thùy dưới phải, chưa có dấu hiệu suy hô hấp. Kê doxycycline 100 mg viên nang, uống 1 viên mỗi 12 giờ trong 7 ngày; hướng dẫn theo dõi nhiệt độ, nhịp thở và quay lại ngay nếu khó thở tăng hoặc xuất hiện rối loạn ý thức.
+
+Thực thể:
+
+* "ho khạc đờm vàng" | TRIỆU_CHỨNG
+* "đau ngực kiểu màng phổi" | TRIỆU_CHỨNG
+* "khó thở khi gắng sức" | TRIỆU_CHỨNG
+* "ho ra máu" | TRIỆU_CHỨNG | assertion: isNegated
+* "lú lẫn" | TRIỆU_CHỨNG | assertion: isNegated
+* "lao phổi" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "ung thư phổi" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "ran nổ đáy phổi phải" | TRIỆU_CHỨNG
+* "X-quang ngực thẳng" | TÊN_XÉT_NGHIỆM
+* "đám mờ phế nang khu trú vùng đáy phải, chưa ghi nhận tràn dịch màng phổi" | KẾT_QUẢ_XÉT_NGHIỆM
+* "CRP" | TÊN_XÉT_NGHIỆM
+* "68 mg/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "viêm phổi cộng đồng thùy dưới phải" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "suy hô hấp" | CHẨN_ĐOÁN | assertion: isNegated | ICD-10: needs_expert_review
+* "doxycycline 100 mg viên nang" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: pulmonary_inpatient_consult_variant
+* document_style: phiếu hội chẩn nội trú
+* concept_families: [nhiễm trùng nhu mô phổi, triệu chứng hô hấp, hình ảnh lồng ngực, chỉ dấu viêm, kháng sinh tetracycline]
+* generation_status: llm_assisted_draft
+
+Mã: 0017
+
+Nội dung:
+Khám Chấn thương chỉnh hình sau tai nạn thể thao. Bệnh nhân nam 24 tuổi tiếp đất sai tư thế khi chơi bóng rổ cách đây 6 ngày, ngay sau đó xuất hiện đau gối trái, sưng khớp và cảm giác hụt chân lúc đổi hướng. Anh không kẹt khớp, không tê bàn chân. Năm 18 tuổi từng bị rách sụn chêm trong cùng bên nhưng điều trị bảo tồn; mẹ đang theo dõi viêm khớp dạng thấp. Hiện dáng đi khập khiễng nhẹ, biên độ gấp gối hạn chế do đau. Nghiệm pháp Lachman dương tính độ 2. MRI gối trái mô tả đứt gần hoàn toàn dây chằng chéo trước, phù tủy xương lồi cầu ngoài và tràn dịch khớp mức độ vừa. Kết luận sơ bộ: đứt dây chằng chéo trước gối trái. Cho naproxen 250 mg viên nén, uống sau ăn ngày hai lần trong thời gian ngắn nếu không có chống chỉ định; mang nẹp, chườm lạnh và bắt đầu vật lý trị liệu trước khi quyết định tái tạo dây chằng.
+
+Thực thể:
+
+* "đau gối trái" | TRIỆU_CHỨNG
+* "sưng khớp" | TRIỆU_CHỨNG
+* "cảm giác hụt chân" | TRIỆU_CHỨNG
+* "kẹt khớp" | TRIỆU_CHỨNG | assertion: isNegated
+* "tê bàn chân" | TRIỆU_CHỨNG | assertion: isNegated
+* "rách sụn chêm trong" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "viêm khớp dạng thấp" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "dáng đi khập khiễng nhẹ" | TRIỆU_CHỨNG
+* "Nghiệm pháp Lachman" | TÊN_XÉT_NGHIỆM
+* "dương tính độ 2" | KẾT_QUẢ_XÉT_NGHIỆM
+* "MRI gối trái" | TÊN_XÉT_NGHIỆM
+* "đứt gần hoàn toàn dây chằng chéo trước, phù tủy xương lồi cầu ngoài và tràn dịch khớp mức độ vừa" | KẾT_QUẢ_XÉT_NGHIỆM
+* "đứt dây chằng chéo trước gối trái" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "naproxen 250 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: sports_knee_injury_assessment
+* document_style: ghi nhận khám chấn thương thể thao
+* concept_families: [chấn thương khớp gối, mất vững khớp, khám dây chằng, MRI cơ xương, thuốc kháng viêm]
+* generation_status: llm_assisted_draft
+
+Mã: 0018
+
+Nội dung:
+Lý do khám: đau nhức mắt trái khởi phát từ tối qua. Bệnh nhân nữ 38 tuổi cho biết cơn đau tăng khi nhìn ánh sáng, kèm sợ ánh sáng và nhìn mờ; không chảy mủ, không song thị. Hồ sơ cũ ghi nhận viêm cột sống dính khớp được chẩn đoán 5 năm trước, hiện theo dõi chuyên khoa Cơ xương khớp. Chị gái bệnh nhân từng điều trị viêm màng bồ đào. Thị lực có chỉnh kính: mắt phải 10/10, mắt trái 6/10. Khám đèn khe phát hiện tế bào tiền phòng 2+, tủa sau giác mạc mịn, đồng tử phản xạ chậm; giác mạc không loét. Nhãn áp Goldmann đo được 14 mmHg mắt trái. Đánh giá: viêm màng bồ đào trước cấp mắt trái, chưa thấy tổn thương giác mạc. Bắt đầu prednisolone acetate 1% hỗn dịch nhỏ mắt theo lịch giảm liều do bác sĩ chuyên khoa hướng dẫn. Bệnh nhân được dặn tái khám sau 48 giờ để kiểm tra phản ứng viêm và nhãn áp.
+
+Thực thể:
+
+* "đau nhức mắt trái" | TRIỆU_CHỨNG
+* "sợ ánh sáng" | TRIỆU_CHỨNG
+* "nhìn mờ" | TRIỆU_CHỨNG
+* "chảy mủ" | TRIỆU_CHỨNG | assertion: isNegated
+* "song thị" | TRIỆU_CHỨNG | assertion: isNegated
+* "viêm cột sống dính khớp" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "viêm màng bồ đào" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "Khám đèn khe" | TÊN_XÉT_NGHIỆM
+* "tế bào tiền phòng 2+, tủa sau giác mạc mịn, đồng tử phản xạ chậm" | KẾT_QUẢ_XÉT_NGHIỆM
+* "loét" | TRIỆU_CHỨNG | assertion: isNegated
+* "Nhãn áp Goldmann" | TÊN_XÉT_NGHIỆM
+* "14 mmHg mắt trái" | KẾT_QUẢ_XÉT_NGHIỆM
+* "viêm màng bồ đào trước cấp mắt trái" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "prednisolone acetate 1% hỗn dịch nhỏ mắt" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: ophthalmic_inflammation_exam
+* document_style: phiếu khám mắt theo mục lý do-khám-đánh giá
+* concept_families: [đau mắt, viêm tiền phòng, bệnh tự miễn liên quan, khám đèn khe, corticosteroid tại chỗ]
+* generation_status: llm_assisted_draft
+
+Mã: 0019
+
+Nội dung:
+Thư tư vấn Huyết học gửi bác sĩ điều trị. Người bệnh nữ 42 tuổi được chuyển khám vì mệt tăng dần trong khoảng ba tháng, chóng mặt khi đứng và thèm nhai đá. Chu kỳ gần đây có kinh nguyệt kéo dài 8–9 ngày; bệnh nhân không đi ngoài phân đen, không nôn ra máu. Tiền sử loét dạ dày đã ổn định từ năm 2020. Em trai được xác nhận beta-thalassemia thể mang gen. Công thức máu toàn bộ cho kết quả Hb 8,9 g/dL, MCV 68 fL, số lượng tiểu cầu 468 G/L. Ferritin huyết thanh là 6 ng/mL. Phết máu ngoại biên ghi nhận hồng cầu nhỏ, nhược sắc, kích thước không đều. Mẫu xét nghiệm hiện nghiêng nhiều về thiếu máu thiếu sắt, tuy nhiên cần đánh giá thêm nguyên nhân mất máu phụ khoa. Đề nghị dùng sắt fumarat 200 mg viên nén, uống theo chỉ định và tái kiểm tra công thức máu sau 4–6 tuần; tư vấn khám phụ khoa nếu lượng kinh tiếp tục nhiều.
+
+Thực thể:
+
+* "mệt tăng dần" | TRIỆU_CHỨNG
+* "chóng mặt khi đứng" | TRIỆU_CHỨNG
+* "thèm nhai đá" | TRIỆU_CHỨNG
+* "kinh nguyệt kéo dài 8–9 ngày" | TRIỆU_CHỨNG
+* "đi ngoài phân đen" | TRIỆU_CHỨNG | assertion: isNegated
+* "nôn ra máu" | TRIỆU_CHỨNG | assertion: isNegated
+* "loét dạ dày" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "beta-thalassemia thể mang gen" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "Công thức máu toàn bộ" | TÊN_XÉT_NGHIỆM
+* "Hb 8,9 g/dL, MCV 68 fL, số lượng tiểu cầu 468 G/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Ferritin huyết thanh" | TÊN_XÉT_NGHIỆM
+* "6 ng/mL" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Phết máu ngoại biên" | TÊN_XÉT_NGHIỆM
+* "hồng cầu nhỏ, nhược sắc, kích thước không đều" | KẾT_QUẢ_XÉT_NGHIỆM
+* "thiếu máu thiếu sắt" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "sắt fumarat 200 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+* "công thức máu" | TÊN_XÉT_NGHIỆM
+
+Provenance draft:
+
+* template_family: hematology_referral_letter
+* document_style: thư tư vấn chuyên khoa
+* concept_families: [thiếu máu hồng cầu nhỏ, mất máu mạn, dự trữ sắt, huyết đồ, bổ sung sắt]
+* generation_status: llm_assisted_draft
+
+Mã: 0020
+
+Nội dung:
+Phiếu đánh giá Sản khoa tại đơn vị khám trong ngày. Thai phụ 27 tuổi, thai lần đầu 10 tuần 3 ngày, đến vì buồn nôn liên tục và nôn 6–8 lần/ngày, gần như không giữ được thức ăn từ ba ngày nay. Chị còn chóng mặt khi đứng và tiểu ít; không ra huyết âm đạo, không đau bụng dưới. Hai năm trước từng sẩy thai sớm ở tuần thứ sáu. Mẹ ruột có tiền sử tiền sản giật trong lần mang thai cuối. Khám thấy môi khô, mạch 102 lần/phút, huyết áp 104/66 mmHg. Ketone niệu cho kết quả 3+. Natri huyết thanh đo được 132 mmol/L. Siêu âm thai qua ngả bụng ghi nhận một thai sống trong tử cung, tim thai 168 lần/phút. Nhận định hiện tại là nôn nghén nặng kèm mất nước nhẹ. Sau bù dịch ban đầu, kê doxylamine 10 mg/pyridoxine 10 mg viên nén giải phóng chậm theo phác đồ của cơ sở; dặn quay lại nếu không uống được nước, lơ mơ hoặc lượng nước tiểu tiếp tục giảm.
+
+Thực thể:
+
+* "buồn nôn liên tục" | TRIỆU_CHỨNG
+* "nôn 6–8 lần/ngày" | TRIỆU_CHỨNG
+* "chóng mặt khi đứng" | TRIỆU_CHỨNG
+* "tiểu ít" | TRIỆU_CHỨNG
+* "ra huyết âm đạo" | TRIỆU_CHỨNG | assertion: isNegated
+* "đau bụng dưới" | TRIỆU_CHỨNG | assertion: isNegated
+* "sẩy thai sớm" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "tiền sản giật" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "môi khô" | TRIỆU_CHỨNG
+* "Ketone niệu" | TÊN_XÉT_NGHIỆM
+* "3+" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Natri huyết thanh" | TÊN_XÉT_NGHIỆM
+* "132 mmol/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Siêu âm thai qua ngả bụng" | TÊN_XÉT_NGHIỆM
+* "một thai sống trong tử cung, tim thai 168 lần/phút" | KẾT_QUẢ_XÉT_NGHIỆM
+* "nôn nghén nặng" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "mất nước nhẹ" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "doxylamine 10 mg/pyridoxine 10 mg viên nén giải phóng chậm" | THUỐC | RxNorm: needs_expert_review
+* "lơ mơ" | TRIỆU_CHỨNG | assertion: isNegated
+
+Provenance draft:
+
+* template_family: obstetric_day_unit_triage
+* document_style: phiếu đánh giá sản khoa trong ngày
+* concept_families: [nôn trong thai kỳ, mất nước, điện giải, siêu âm thai sớm, thuốc chống nôn phối hợp]
+* generation_status: llm_assisted_draft
+
+Mã: 0021
+
+Nội dung:
+Khám TMH ngoại trú – dữ liệu gõ nhanh từ máy phòng số 3. Nữ 39 tuổi than nghẹtmũi bên trái gần 1 tuần, chảy dịch mũi đặc màu vàng và đau vùng măt tăng rõ khi cúi đầu. Chị không nhìn đôi, không sưng quanh mắt. Tiền sử polyp mũi đã cắt năm 2018; anh trai từng mổ vì viêm xoang mạn. Khám ghi nhận niêm mạc phù nề, dịchmủ khe giữa trái; HA126/78M88T37,8°C. Nội soi mũi: phù nề khe giữa và mủ chảy từ lỗ thông xoang hàm trái. CT xoang không cản quang cho thấy dày niêm mạc gần toàn bộ xoang hàm trái, chưa thấy phá hủy xương. Chẩn đoán hiện tại là viêm xoang hàm cấp bên trái. Kê amoxicillin/clavulanate 875 mg/125 mg viên nén, uống 1 viên mỗi 12 giờ sau ăn. Ghi chen do lỗi đồng bộ: scantoa_cu?khong_tim_thay//autosaveOK. Dặn tái khám nếu đau tăng hoặc xuất hiện phù quanh mắt.
+
+Thực thể:
+
+* "nghẹtmũi bên trái" | TRIỆU_CHỨNG
+* "chảy dịch mũi đặc màu vàng" | TRIỆU_CHỨNG
+* "đau vùng măt" | TRIỆU_CHỨNG
+* "nhìn đôi" | TRIỆU_CHỨNG | assertion: isNegated
+* "sưng quanh mắt" | TRIỆU_CHỨNG | assertion: isNegated
+* "polyp mũi" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "viêm xoang mạn" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "niêm mạc phù nề" | TRIỆU_CHỨNG
+* "dịchmủ khe giữa trái" | TRIỆU_CHỨNG
+* "Nội soi mũi" | TÊN_XÉT_NGHIỆM
+* "phù nề khe giữa và mủ chảy từ lỗ thông xoang hàm trái" | KẾT_QUẢ_XÉT_NGHIỆM
+* "CT xoang không cản quang" | TÊN_XÉT_NGHIỆM
+* "dày niêm mạc gần toàn bộ xoang hàm trái, chưa thấy phá hủy xương" | KẾT_QUẢ_XÉT_NGHIỆM
+* "viêm xoang hàm cấp bên trái" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "amoxicillin/clavulanate 875 mg/125 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+* "đau tăng" | TRIỆU_CHỨNG
+* "phù quanh mắt" | TRIỆU_CHỨNG
+
+Provenance draft:
+
+* template_family: ent_noisy_fast_entry_0021
+* document_style: phiếu khám tai mũi họng nhập nhanh có lỗi dính chữ
+* concept_families: [triệu chứng mũi xoang, nội soi mũi, CT xoang, nhiễm khuẩn xoang, kháng sinh phối hợp]
+* generation_status: llm_assisted_draft
+
+Mã: 0022
+
+Nội dung:
+Biên bản nội soi tiêu hóa trên. Bệnh nhân nam 45 tuổi được chỉ định kiểm tra vì đau thượng vị âm ỉ, đầy bụng sau ăn và buồn nôn nhẹ kéo dài khoảng 3 tuần. Không nôn ra máu, không đi ngoài phân đen. Người bệnh từng điều trị loét hành tá tràng cách đây 6 năm; mẹ mất vì ung thư dạ dày. Nội soi dạ dày ghi nhận niêm mạc hang vị phù nề, nhiều chấm xuất huyết nông, hành tá tràng không biến dạng. CLO test: dương tính. Đoạn nhập liệu bị dính từ máy soi: ảnh03jpgđãđínhkèm--mẫusinhthiếtKHÔNGlấy. Nhận định phù hợp viêm dạ dày hoạt động liên quan Helicobacter pylori. Bắt đầu bismuth subcitrate 120 mg viên nén theo phác đồ phối hợp của bác sĩ điều trị; tránh tự ý ngừng thuốc khi triệu chứng giảm. Bệnh nhân được giải thích cần quay lại sớm nếu xuất hiện nôn ra máu hoặc đi ngoài phân đen.
+
+Thực thể:
+
+* "đau thượng vị âm ỉ" | TRIỆU_CHỨNG
+* "đầy bụng sau ăn" | TRIỆU_CHỨNG
+* "buồn nôn nhẹ" | TRIỆU_CHỨNG
+* "nôn ra máu" | TRIỆU_CHỨNG | assertion: isNegated
+* "đi ngoài phân đen" | TRIỆU_CHỨNG | assertion: isNegated
+* "loét hành tá tràng" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "ung thư dạ dày" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "Nội soi dạ dày" | TÊN_XÉT_NGHIỆM
+* "niêm mạc hang vị phù nề, nhiều chấm xuất huyết nông, hành tá tràng không biến dạng" | KẾT_QUẢ_XÉT_NGHIỆM
+* "CLO test" | TÊN_XÉT_NGHIỆM
+* "dương tính" | KẾT_QUẢ_XÉT_NGHIỆM
+* "viêm dạ dày hoạt động liên quan Helicobacter pylori" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "bismuth subcitrate 120 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+* "nôn ra máu" | TRIỆU_CHỨNG
+* "đi ngoài phân đen" | TRIỆU_CHỨNG
+
+Provenance draft:
+
+* template_family: gastro_endoscopy_corrupted_export_0022
+* document_style: biên bản nội soi có chuỗi xuất dữ liệu bị dính
+* concept_families: [triệu chứng tiêu hóa trên, tiền sử loét, nội soi dạ dày, xét nghiệm urease, điều trị chứa bismuth]
+* generation_status: llm_assisted_draft
+
+Mã: 0023
+
+Nội dung:
+Phiếu khám Nhi – ghi từ lời mẹ, một số chỗ thiếu khoảng trắng. Bé trai 5 tuổi có đau tai phải từ đêm qua, sốt 38,7°C, quấykhóc về đêm và nghe kém bên phải. Mẹ không thấy chảy dịch tai; trẻ không co giật. Lúc 2 tuổi bé từng có viêm tai giữa thanh dịch, đã theo dõi ổn. Dì ruột bị điếc bẩm sinh. Cânnặng14,2kgMạch116lần/phút. Nội soi tai cho thấy màng nhĩ phải đỏ, phồng, mất tam giác sáng; ống tai ngoài không phù nề. Nhĩ lượng đồ có dạng type B ở tai phải, type A ở tai trái. Chẩn đoán: viêm tai giữa cấp tai phải. Kê cefdinir 250 mg/5 mL hỗn dịch uống, liều cụ thể tính theo cân nặng và đơn của bác sĩ. Dòng lỗi từ phần mềm: toa_print2lan//tenBNbi_dinhchu. Gia đình được dặn theo dõi sốt, mức độ đau và khả năng nghe của trẻ.
+
+Thực thể:
+
+* "đau tai phải" | TRIỆU_CHỨNG
+* "sốt 38,7°C" | TRIỆU_CHỨNG
+* "quấykhóc về đêm" | TRIỆU_CHỨNG
+* "nghe kém bên phải" | TRIỆU_CHỨNG
+* "chảy dịch tai" | TRIỆU_CHỨNG | assertion: isNegated
+* "co giật" | TRIỆU_CHỨNG | assertion: isNegated
+* "viêm tai giữa thanh dịch" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "điếc bẩm sinh" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "Nội soi tai" | TÊN_XÉT_NGHIỆM
+* "màng nhĩ phải đỏ, phồng, mất tam giác sáng; ống tai ngoài không phù nề" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Nhĩ lượng đồ" | TÊN_XÉT_NGHIỆM
+* "type B ở tai phải, type A ở tai trái" | KẾT_QUẢ_XÉT_NGHIỆM
+* "viêm tai giữa cấp tai phải" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "cefdinir 250 mg/5 mL hỗn dịch uống" | THUỐC | RxNorm: needs_expert_review
+* "sốt" | TRIỆU_CHỨNG
+* "đau" | TRIỆU_CHỨNG
+* "khả năng nghe" | TRIỆU_CHỨNG
+
+Provenance draft:
+
+* template_family: pediatric_ent_parent_dictation_0023
+* document_style: phiếu khám nhi ghi theo lời người chăm sóc, có lỗi dính ký tự
+* concept_families: [đau tai, giảm thính lực, nội soi tai, nhĩ lượng đồ, kháng sinh nhi khoa]
+* generation_status: llm_assisted_draft
+
+Mã: 0024
+
+Nội dung:
+Progress note Cơ xương khớp, tái khám lần đầu. Nữ 51 tuổi báo đau khớp bàn-ngón hai bên gần 4 tháng, cứngkhớp buổi sáng 75 phút và sưng cổ tay phải từng đợt. Chị không loét miệng, không phát ban cánh bướm. Năm 2022 từng được chẩn đoán viêm gân gấp ngón III; chị gái đang điều trị viêm khớp vảy nến. Khám hôm nay: ấn đau nhiều khớp MCP, vận động cổ tay hạn chế nhẹ. Anti-CCP định lượng: 186 U/mL. Tốc độ máu lắng giờ đầu: 54 mm. Siêu âm khớp cổ tay ghi nhận dày màng hoạt dịch kèm tín hiệu Doppler mức 2. note_oldcopy--khopP?khopT?--đã sửa nhưng chuỗi vẫn còn. Tổng hợp lâm sàng và xét nghiệm hướng đến viêm khớp dạng thấp huyết thanh dương tính. Khởi trị methotrexate 2,5 mg viên nén theo lịch hàng tuần do bác sĩ chuyên khoa kê, đồng thời theo dõi công thức máu và chức năng gan định kỳ.
+
+Thực thể:
+
+* "đau khớp bàn-ngón hai bên" | TRIỆU_CHỨNG
+* "cứngkhớp buổi sáng 75 phút" | TRIỆU_CHỨNG
+* "sưng cổ tay phải" | TRIỆU_CHỨNG
+* "loét miệng" | TRIỆU_CHỨNG | assertion: isNegated
+* "phát ban cánh bướm" | TRIỆU_CHỨNG | assertion: isNegated
+* "viêm gân gấp ngón III" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "viêm khớp vảy nến" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "ấn đau nhiều khớp MCP" | TRIỆU_CHỨNG
+* "vận động cổ tay hạn chế nhẹ" | TRIỆU_CHỨNG
+* "Anti-CCP định lượng" | TÊN_XÉT_NGHIỆM
+* "186 U/mL" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Tốc độ máu lắng giờ đầu" | TÊN_XÉT_NGHIỆM
+* "54 mm" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Siêu âm khớp cổ tay" | TÊN_XÉT_NGHIỆM
+* "dày màng hoạt dịch kèm tín hiệu Doppler mức 2" | KẾT_QUẢ_XÉT_NGHIỆM
+* "viêm khớp dạng thấp huyết thanh dương tính" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "methotrexate 2,5 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+* "công thức máu" | TÊN_XÉT_NGHIỆM
+* "chức năng gan" | TÊN_XÉT_NGHIỆM
+
+Provenance draft:
+
+* template_family: rheumatology_progress_fragmented_0024
+* document_style: progress note chuyên khoa có chuỗi sao chép cũ chen giữa
+* concept_families: [viêm đa khớp, cứng khớp buổi sáng, tự kháng thể, siêu âm khớp, thuốc điều hòa miễn dịch]
+* generation_status: llm_assisted_draft
+
+Mã: 0025
+
+Nội dung:
+Endocrine tele-note, kết quả được copy từ cổng labo nên chữ đôi chỗ bị dính. Nam 32 tuổi trình bày hồi hộp gần như hằng ngày, runtay khi cầm điện thoại, sụt 4 kg trong 2 tháng và khó chịu khi trời nóng. Anh không đau ngực, không ngất. Tiền sử viêm tuyến giáp bán cấp năm 2019, đã hồi phục; mẹ đang điều trị bệnh Basedow. Tự đo mạch tại nhà thường 105–115 lần/phút. TSH huyết thanh: <0,01 mIU/L. FT4: 38,6 pmol/L. Kháng thể TRAb: 7,4 IU/L. Điện tâm đồ cho kết quả nhịp xoang 112 lần/phút, không ghi nhận rối loạn dẫn truyền. chuỗingẫu_nhiên: rawcopy_end--ID??--visitmerge0025. Đánh giá hiện tại phù hợp cường giáp do bệnh Graves. Bắt đầu carbimazole 5 mg viên nén theo liều do bác sĩ Nội tiết chỉ định; tư vấn tái khám ngay nếu sốt, đau họng hoặc mệt tăng rõ trong thời gian dùng thuốc.
+
+Thực thể:
+
+* "hồi hộp" | TRIỆU_CHỨNG
+* "runtay" | TRIỆU_CHỨNG
+* "sụt 4 kg" | TRIỆU_CHỨNG
+* "khó chịu khi trời nóng" | TRIỆU_CHỨNG
+* "đau ngực" | TRIỆU_CHỨNG | assertion: isNegated
+* "ngất" | TRIỆU_CHỨNG | assertion: isNegated
+* "viêm tuyến giáp bán cấp" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "bệnh Basedow" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "TSH huyết thanh" | TÊN_XÉT_NGHIỆM
+* "<0,01 mIU/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "FT4" | TÊN_XÉT_NGHIỆM
+* "38,6 pmol/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Kháng thể TRAb" | TÊN_XÉT_NGHIỆM
+* "7,4 IU/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Điện tâm đồ" | TÊN_XÉT_NGHIỆM
+* "nhịp xoang 112 lần/phút, không ghi nhận rối loạn dẫn truyền" | KẾT_QUẢ_XÉT_NGHIỆM
+* "cường giáp do bệnh Graves" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "carbimazole 5 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+* "sốt" | TRIỆU_CHỨNG
+* "đau họng" | TRIỆU_CHỨNG
+* "mệt tăng rõ" | TRIỆU_CHỨNG
+
+Provenance draft:
+
+* template_family: endocrine_lab_portal_merge_0025
+* document_style: tele-note nội tiết trộn dữ liệu labo và chuỗi hệ thống
+* concept_families: [triệu chứng cường giáp, xét nghiệm chức năng tuyến giáp, tự kháng thể, điện tâm đồ, thuốc kháng giáp]
+* generation_status: llm_assisted_draft
+
+Mã: 0026
+
+Nội dung:
+Phiếu tiếp nhận Cấp cứu–Độc chất, nhập lúc 06:35. Nam 41 tuổi được đồng nghiệp đưa vào sau khi làm việc khoảng 2 giờ trong kho kín có máy phát điện đang chạy. Bệnh nhân xuất hiện đau đầu âm ỉ, chóng mặt và buồn nôn, đi không vững nhẹ; không đau ngực, không ngất. Hồ sơ cũ ghi động kinh thời niên thiếu, đã ngừng thuốc hơn 15 năm; bố từng điều trị bệnh mạch vành. Khám: tỉnh, trả lời đúng, da hồng bất thường; M105 HA124/76 SpO2=99% nhưng tín hiệu kẹp chập chờn. Khí máu động mạch: pH 7,39, lactate 2,6 mmol/L. Carboxyhemoglobin đo được 18,4%. Chuỗi máy monitor bị ghép: bed07alarmoff??bn_da_ky//0602. Chẩn đoán làm việc là ngộ độc carbon monoxide mức độ vừa. Bệnh nhân được cho oxy y tế 100% qua mặt nạ không thở lại và theo dõi thần kinh liên tục; hội chẩn chuyên khoa nếu diễn biến không thuận lợi.
+
+Thực thể:
+
+* "đau đầu âm ỉ" | TRIỆU_CHỨNG
+* "chóng mặt" | TRIỆU_CHỨNG
+* "buồn nôn" | TRIỆU_CHỨNG
+* "đi không vững nhẹ" | TRIỆU_CHỨNG
+* "đau ngực" | TRIỆU_CHỨNG | assertion: isNegated
+* "ngất" | TRIỆU_CHỨNG | assertion: isNegated
+* "động kinh" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "bệnh mạch vành" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "da hồng bất thường" | TRIỆU_CHỨNG
+* "Khí máu động mạch" | TÊN_XÉT_NGHIỆM
+* "pH 7,39, lactate 2,6 mmol/L" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Carboxyhemoglobin" | TÊN_XÉT_NGHIỆM
+* "18,4%" | KẾT_QUẢ_XÉT_NGHIỆM
+* "ngộ độc carbon monoxide mức độ vừa" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "oxy y tế 100% qua mặt nạ không thở lại" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: emergency_toxicology_monitor_noise_0026
+* document_style: phiếu tiếp nhận cấp cứu có dữ liệu monitor ghép lỗi
+* concept_families: [phơi nhiễm khí độc, triệu chứng thần kinh, khí máu, carboxyhemoglobin, liệu pháp oxy]
+* generation_status: llm_assisted_draft
+
+Mã: 0027
+
+Nội dung:
+Oncology post-op review, tuần thứ 6 sau mổ bảo tồn vú trái. Nữ 58 tuổi cho biết còn căng tức vùng mổ khi đưa tay cao và tê mặt trong cánh tay trái, mức độ giảm dần. Bệnh nhân không sốt, không chảy dịch vết mổ. Trước đây từng theo dõi u xơ tuyến vú; dì ruột mắc ung thư buồng trứng lúc 49 tuổi. Sẹo mổ khô, vùng nách không đỏ, vận động vai gần đủ. Mô bệnh học sau mổ ghi nhận khối u ác tính 18 mm, ER 90%, PR 70%, HER2 âm tính, diện cắt không còn tế bào u. Đo mật độ xương DEXA cho T-score cổ xương đùi −1,2. Dòng xuất tự động: MDTfinal_final2???filelocked_onc. Đánh giá hiện tại: ung thư biểu mô ống tuyến vú xâm nhập bên trái, giai đoạn sau phẫu thuật, thụ thể nội tiết dương tính. Sau trao đổi lợi ích và nguy cơ, bắt đầu letrozole 2,5 mg viên nén uống mỗi ngày, đồng thời tiếp tục bài tập phục hồi vai.
+
+Thực thể:
+
+* "căng tức vùng mổ" | TRIỆU_CHỨNG
+* "tê mặt trong cánh tay trái" | TRIỆU_CHỨNG
+* "sốt" | TRIỆU_CHỨNG | assertion: isNegated
+* "chảy dịch vết mổ" | TRIỆU_CHỨNG | assertion: isNegated
+* "u xơ tuyến vú" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "ung thư buồng trứng" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "Mô bệnh học sau mổ" | TÊN_XÉT_NGHIỆM
+* "khối u ác tính 18 mm, ER 90%, PR 70%, HER2 âm tính, diện cắt không còn tế bào u" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Đo mật độ xương DEXA" | TÊN_XÉT_NGHIỆM
+* "T-score cổ xương đùi −1,2" | KẾT_QUẢ_XÉT_NGHIỆM
+* "ung thư biểu mô ống tuyến vú xâm nhập bên trái" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "letrozole 2,5 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: breast_oncology_postop_corrupt_export_0027
+* document_style: ghi nhận tái khám ung bướu sau phẫu thuật
+* concept_families: [triệu chứng hậu phẫu, mô bệnh học, thụ thể nội tiết, mật độ xương, nội tiết trị liệu]
+* generation_status: llm_assisted_draft
+
+Mã: 0028
+
+Nội dung:
+Khám Răng–Hàm–Mặt không hẹn trước. Nam 30 tuổi báo đau răng hàm dưới phải tăng nhanh từ 2 ngày trước, sau đó sưng má phải và khó há miệng; đêm qua gần như không ngủ. Người bệnh không khó thở, không nuốt nghẹn. Năm ngoái từng viêm quanh thân răng cùng vị trí nhưng bỏ tái khám; ông ngoại có rối loạn đông máu chưa rõ loại. Khám trong miệng thấy lợi quanh răng 48 đỏ, ấn có dịch mủ, há miệng khoảng 24 mm. X-quang panorama cho thấy răng 48 mọc lệch gần, thân răng tì vào mặt xa răng 47, chưa thấy tổn thương xương lan rộng. Công thức máu: bạch cầu 13,2 G/L, bạch cầu trung tính 82%. autoText_dental: chuphimguiFAIL→retryok//rang48rang48. Nhận định là áp xe quanh thân răng 48. Kê clindamycin 300 mg viên nang theo đơn chuyên khoa, kết hợp súc rửa tại chỗ; dự kiến nhổ răng sau khi tình trạng viêm cấp được kiểm soát.
+
+Thực thể:
+
+* "đau răng hàm dưới phải" | TRIỆU_CHỨNG
+* "sưng má phải" | TRIỆU_CHỨNG
+* "khó há miệng" | TRIỆU_CHỨNG
+* "khó thở" | TRIỆU_CHỨNG | assertion: isNegated
+* "nuốt nghẹn" | TRIỆU_CHỨNG | assertion: isNegated
+* "viêm quanh thân răng" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "rối loạn đông máu" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "lợi quanh răng 48 đỏ" | TRIỆU_CHỨNG
+* "dịch mủ" | TRIỆU_CHỨNG
+* "X-quang panorama" | TÊN_XÉT_NGHIỆM
+* "răng 48 mọc lệch gần, thân răng tì vào mặt xa răng 47, chưa thấy tổn thương xương lan rộng" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Công thức máu" | TÊN_XÉT_NGHIỆM
+* "bạch cầu 13,2 G/L, bạch cầu trung tính 82%" | KẾT_QUẢ_XÉT_NGHIỆM
+* "áp xe quanh thân răng 48" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "clindamycin 300 mg viên nang" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: maxillofacial_walkin_autotext_0028
+* document_style: phiếu khám răng hàm mặt không hẹn trước có lỗi auto-text
+* concept_families: [đau răng, nhiễm trùng quanh thân răng, hình ảnh panorama, huyết học, lincosamide]
+* generation_status: llm_assisted_draft
+
+Mã: 0029
+
+Nội dung:
+Tóm tắt đánh giá Mạch máu trong ngày. Nữ 46 tuổi vừa trở về sau chuyến bay kéo dài 12 giờ, sáng nay nhận thấy sưng cẳng chân trái, đau căng bắp chân và cảm giác nóng da khi đứng. Chị không khó thở, không đau ngực. Tiền sử giãn tĩnh mạch nông đã điều trị bảo tồn; anh ruột từng bị thuyên tắc phổi sau phẫu thuật. Chu vi cẳng chân trái lớn hơn bên phải 3,1 cm. D-dimer định lượng: 2.480 ng/mL FEU. Siêu âm Doppler tĩnh mạch chi dưới cho thấy tĩnh mạch khoeo trái không xẹp khi đè, có huyết khối giảm âm lan một đoạn ngắn lên tĩnh mạch đùi nông. Phần mềm tự ghép: vascular_formA+formA_old--xoá?chưa_xóa. Chẩn đoán là huyết khối tĩnh mạch sâu cấp chi dưới trái. Sau đánh giá nguy cơ chảy máu, kê apixaban 5 mg viên nén với liều khởi đầu theo phác đồ của cơ sở và bố trí tái khám chuyên khoa.
+
+Thực thể:
+
+* "sưng cẳng chân trái" | TRIỆU_CHỨNG
+* "đau căng bắp chân" | TRIỆU_CHỨNG
+* "cảm giác nóng da" | TRIỆU_CHỨNG
+* "khó thở" | TRIỆU_CHỨNG | assertion: isNegated
+* "đau ngực" | TRIỆU_CHỨNG | assertion: isNegated
+* "giãn tĩnh mạch nông" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "thuyên tắc phổi" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "D-dimer định lượng" | TÊN_XÉT_NGHIỆM
+* "2.480 ng/mL FEU" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Siêu âm Doppler tĩnh mạch chi dưới" | TÊN_XÉT_NGHIỆM
+* "tĩnh mạch khoeo trái không xẹp khi đè, có huyết khối giảm âm lan một đoạn ngắn lên tĩnh mạch đùi nông" | KẾT_QUẢ_XÉT_NGHIỆM
+* "huyết khối tĩnh mạch sâu cấp chi dưới trái" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "apixaban 5 mg viên nén" | THUỐC | RxNorm: needs_expert_review
+
+Provenance draft:
+
+* template_family: vascular_daycase_duplicate_form_0029
+* document_style: tóm tắt đánh giá mạch máu có biểu mẫu cũ bị ghép
+* concept_families: [phù một bên chân, huyết khối tĩnh mạch, D-dimer, siêu âm Doppler, thuốc chống đông]
+* generation_status: llm_assisted_draft
+
+Mã: 0030
+
+Nội dung:
+Sleep clinic report, dữ liệu nhận từ ứng dụng đặt lịch nên vài từ bị nối. Nam 44 tuổi được vợ đưa đến vì ngáyto hầu như mỗi đêm, nhiều lần thức giấc nghẹt thở và buồn ngủ ban ngày đến mức khó tập trung khi họp. Bệnh nhân không đau ngực về đêm, không mộng du. Tiền sử viêm mũi dị ứng từ thời sinh viên; bố từng được chẩn đoán ngưng thở khi ngủ nhưng không dùng máy đều. BMI 31,6 kg/m², vòng cổ 43 cm. Thang điểm buồn ngủ Epworth cho kết quả 15/24. Đa ký giấc ngủ qua đêm ghi nhận AHI 28,4 lần/giờ, SpO₂ thấp nhất 81%, thời gian nằm ngửa làm chỉ số tăng rõ. textmerge_SLP: room2room2//audio_missing? nhưng báo cáođãký. Kết luận phù hợp hội chứng ngưng thở tắc nghẽn khi ngủ mức độ trung bình. Trong lúc chờ chỉnh áp lực CPAP, cho fluticasone furoate 27,5 microgam/xịt hỗn dịch xịt mũi để kiểm soát nghẹt mũi liên quan.
+
+Thực thể:
+
+* "ngáyto" | TRIỆU_CHỨNG
+* "thức giấc nghẹt thở" | TRIỆU_CHỨNG
+* "buồn ngủ ban ngày" | TRIỆU_CHỨNG
+* "khó tập trung" | TRIỆU_CHỨNG
+* "đau ngực về đêm" | TRIỆU_CHỨNG | assertion: isNegated
+* "mộng du" | TRIỆU_CHỨNG | assertion: isNegated
+* "viêm mũi dị ứng" | CHẨN_ĐOÁN | assertion: isHistorical | ICD-10: needs_expert_review
+* "ngưng thở khi ngủ" | CHẨN_ĐOÁN | assertion: isFamily | ICD-10: needs_expert_review
+* "Thang điểm buồn ngủ Epworth" | TÊN_XÉT_NGHIỆM
+* "15/24" | KẾT_QUẢ_XÉT_NGHIỆM
+* "Đa ký giấc ngủ qua đêm" | TÊN_XÉT_NGHIỆM
+* "AHI 28,4 lần/giờ, SpO₂ thấp nhất 81%, thời gian nằm ngửa làm chỉ số tăng rõ" | KẾT_QUẢ_XÉT_NGHIỆM
+* "hội chứng ngưng thở tắc nghẽn khi ngủ mức độ trung bình" | CHẨN_ĐOÁN | ICD-10: needs_expert_review
+* "fluticasone furoate 27,5 microgam/xịt hỗn dịch xịt mũi" | THUỐC | RxNorm: needs_expert_review
+* "nghẹt mũi" | TRIỆU_CHỨNG
+
+Provenance draft:
+
+* template_family: sleep_application_textmerge_0030
+* document_style: báo cáo phòng khám giấc ngủ trộn dữ liệu ứng dụng
+* concept_families: [rối loạn hô hấp khi ngủ, buồn ngủ ban ngày, đa ký giấc ngủ, bệnh mũi kèm theo, corticosteroid xịt mũi]
+* generation_status: llm_assisted_draft

@@ -1,0 +1,22 @@
+{
+  "experiment_name": "phase3-distilmbert-v2",
+  "base_model_dir": "models/base/distilbert-base-multilingual-cased",
+  "train_features": "data/processed/ner/transformer/phase3_train_v2_distilmbert.jsonl",
+  "dev_features": "data/processed/ner/transformer/independent_dev_distilmbert_v1.jsonl",
+  "output_dir": "models/ner/phase3-distilmbert-v2",
+  "tagging_scheme": "BILOU",
+  "max_length": 256,
+  "stride": 64,
+  "seed": 20260716,
+  "epochs": 3,
+  "train_batch_size": 4,
+  "eval_batch_size": 8,
+  "gradient_accumulation_steps": 4,
+  "learning_rate": 0.00004,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "gradient_clip_norm": 1.0,
+  "early_stopping_patience": 2,
+  "minimum_span_confidence": 0.55,
+  "device": "auto"
+}

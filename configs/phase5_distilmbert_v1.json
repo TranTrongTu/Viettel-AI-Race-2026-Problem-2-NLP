@@ -1,0 +1,22 @@
+{
+  "experiment_name": "phase5-distilmbert-cross-encoder-v1",
+  "initial_model_dir": "models/base/distilbert-base-multilingual-cased",
+  "pairs_path": "data/processed/reranker/phase5_kb_pairs_v1.jsonl",
+  "output_dir": "models/reranker/phase5-distilmbert-v1",
+  "report_path": "logs/phase5_distilmbert_v1.json",
+  "max_length": 96,
+  "seed": 20260723,
+  "epochs": 2,
+  "train_batch_size": 32,
+  "eval_batch_size": 64,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.00003,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "gradient_clip_norm": 1.0,
+  "early_stopping_patience": 1,
+  "freeze_embeddings": true,
+  "freeze_encoder_layers": 5,
+  "hybrid_alpha_grid": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+  "device": "auto"
+}

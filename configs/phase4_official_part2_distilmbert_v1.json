@@ -1,0 +1,32 @@
+{
+  "experiment_name": "phase4-official-part2-distilmbert-v1",
+  "initial_model_dir": "models/assertion/phase4-distilmbert-v2",
+  "train_sources": [
+    {
+      "path": "data/processed/assertions/official_part2_train_v1.jsonl",
+      "dataset_role": "official_train",
+      "max_samples": 3500
+    }
+  ],
+  "dev_samples": "data/processed/assertions/official_part2_dev_v1.jsonl",
+  "dev_dataset_role": "official_dev",
+  "output_dir": "models/assertion/phase4-official-part2-distilmbert-v1",
+  "max_length": 256,
+  "left_chars": 100,
+  "right_chars": 100,
+  "seed": 20260718,
+  "epochs": 1,
+  "train_batch_size": 16,
+  "eval_batch_size": 32,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "gradient_clip_norm": 1.0,
+  "early_stopping_patience": 2,
+  "positive_weight_cap": 8.0,
+  "threshold_grid": [0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8],
+  "freeze_embeddings": false,
+  "freeze_encoder_layers": 3,
+  "device": "auto"
+}

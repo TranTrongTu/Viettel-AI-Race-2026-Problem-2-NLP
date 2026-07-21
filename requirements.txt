@@ -1,0 +1,9 @@
+# Direct runtime dependencies. Use requirements-lock.txt for an exact install.
+numpy==1.26.4
+safetensors==0.8.0
+tokenizers==0.22.2
+torch==2.13.0
+transformers==5.1.0
+gliner==0.2.26
+onnxruntime==1.23.2
+sentencepiece==0.2.2

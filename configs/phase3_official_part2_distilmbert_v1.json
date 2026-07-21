@@ -1,0 +1,28 @@
+{
+  "experiment_name": "phase3-official-part2-distilmbert-v1",
+  "base_model_dir": "models/ner/phase3-distilmbert-v3",
+  "train_features": "data/processed/ner/transformer/official_part2_train_distilmbert_v1.jsonl",
+  "dev_features": "data/processed/ner/transformer/official_part2_dev_distilmbert_v1.jsonl",
+  "train_dataset_roles": [
+    "official_train"
+  ],
+  "dev_dataset_roles": [
+    "official_dev"
+  ],
+  "output_dir": "models/ner/phase3-official-part2-distilmbert-v1",
+  "tagging_scheme": "BILOU",
+  "max_length": 384,
+  "stride": 192,
+  "seed": 20260718,
+  "epochs": 4,
+  "train_batch_size": 2,
+  "eval_batch_size": 4,
+  "gradient_accumulation_steps": 8,
+  "learning_rate": 0.00003,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "gradient_clip_norm": 1.0,
+  "early_stopping_patience": 2,
+  "minimum_span_confidence": 0.5,
+  "device": "auto"
+}

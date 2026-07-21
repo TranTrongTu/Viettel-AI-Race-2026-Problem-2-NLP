@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Model weights and artifacts
+models/
+
+# Datasets and Knowledge Bases
+data/
+
+# Predictions and outputs
+output/
+output_v*/
+outputs/
+*.zip
+*.tar.gz
+*.tgz
+
+# Logs and runtime summaries
+logs/
+*.log
+
+# Agent caches and temp files
+.agents/
+.pytest_cache/
+.coverage
+htmlcov/

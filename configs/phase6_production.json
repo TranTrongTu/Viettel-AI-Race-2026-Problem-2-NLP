@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "profile_name": "phase6-production-v1",
+  "seed": 20260724,
+  "paths": {
+    "input_dir": "input",
+    "output_dir": "output",
+    "runtime_log": "logs/phase6_runtime.json"
+  },
+  "pipeline": {
+    "extraction_mode": "rule",
+    "assertion_mode": "hybrid",
+    "candidate_mode": "hybrid",
+    "reranker_vocabularies": [
+      "RXNORM"
+    ],
+    "icd10_policy": "lexical"
+  },
+  "runtime": {
+    "device": "auto",
+    "ner_batch_size": 8,
+    "assertion_batch_size": 16,
+    "reranker_batch_size": 16
+  },
+  "knowledge_base": {
+    "icd10": {
+      "index_path": "data/knowledge_base/icd10/index.sqlite3",
+      "sha256": "ca56ab63ae0463cfa88035c20ee59240ab7b5b497439b63f33275163ea2e21c4",
+      "build_manifest_path": "data/knowledge_base/icd10/build_manifest.json",
+      "build_manifest_sha256": "7319b5f8512df3020571da036e4742054b688547a607448acf7c8060aa81a3ba"
+    },
+    "rxnorm": {
+      "index_path": "data/knowledge_base/rxnorm/index.sqlite3",
+      "sha256": "0777d481e7399e0206590f71f70e6d2db74a9673d2a0cd56bd9fa1738006148e",
+      "build_manifest_path": "data/knowledge_base/rxnorm/build_manifest.json",
+      "build_manifest_sha256": "da9af0c8fcc6ed3936647f6ba9e4e7c8aaea1785ffb97fd89ea4c800eee302c2"
+    }
+  },
+  "models": {
+    "ner": {
+      "model_dir": "models/ner/phase3-distilmbert-v3",
+      "minimum_confidence": 0.6,
+      "enabled": false
+    },
+    "assertion": {
+      "model_dir": "models/assertion/phase4-distilmbert-v2",
+      "manifest_path": "models/assertion/phase4-distilmbert-v2/artifact_manifest.json",
+      "manifest_sha256": "b3cc1c1bab2de79a97cd5dafe5a7e75374af9abc537deef65d978655b932f8e9"
+    },
+    "reranker": {
+      "model_dir": "models/reranker/phase5-distilmbert-v1",
+      "manifest_path": "models/reranker/phase5-distilmbert-v1/artifact_manifest.json",
+      "manifest_sha256": "be94f205f28fa6746fafdc4d98eb3bc3e3f74200dd6d6848afe812c80465016b"
+    }
+  },
+  "artifact_gate": {
+    "strict": true,
+    "promotion_decision": {
+      "path": "logs/phase5_promotion_decision_v1.json",
+      "sha256": "844388d6c09bb879d2c3e2e4db85b06a07e39283745af9a240f321b5342a690e"
+    }
+  }
+}

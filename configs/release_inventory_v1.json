@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "release_name": "phase7-v1",
+  "include": [
+    {"category": "documentation", "path": "README.md"},
+    {"category": "documentation", "path": "PLAN.md"},
+    {"category": "documentation", "path": "DEBAI.md"},
+    {"category": "environment", "path": "pyproject.toml"},
+    {"category": "environment", "path": "requirements.txt"},
+    {"category": "environment", "path": "requirements-lock.txt"},
+    {"category": "environment", "path": "requirements-training.txt"},
+    {"category": "environment", "path": "requirements-kb.txt"},
+    {"category": "configuration", "glob": "configs/*.json"},
+    {"category": "source", "glob": "src/**/*.py"},
+    {"category": "scripts", "glob": "scripts/**/*.py"},
+    {"category": "tests", "glob": "tests/**/*.py"},
+
+    {"category": "production_model", "glob": "models/assertion/phase4-distilmbert-v2/*"},
+    {"category": "production_model", "glob": "models/reranker/phase5-distilmbert-v1/*"},
+    {"category": "production_knowledge_base", "glob": "data/knowledge_base/icd10/*"},
+    {"category": "production_knowledge_base", "glob": "data/knowledge_base/rxnorm/*"},
+
+    {"category": "training_model", "glob": "models/base/distilbert-base-multilingual-cased/*"},
+    {"category": "training_model", "glob": "models/ner/phase3-distilmbert-v3/*"},
+    {"category": "training_model", "glob": "models/assertion/phase4-distilmbert-v1/*"},
+    {"category": "training_data", "path": "data/processed/ner/transformer/phase3_train_v3_mixed_distilmbert.jsonl"},
+    {"category": "training_data", "path": "data/processed/ner/transformer/independent_dev_distilmbert_v1.jsonl"},
+    {"category": "training_data", "path": "data/processed/assertions/synthetic_train_v1.jsonl"},
+    {"category": "training_data", "path": "data/processed/assertions/phase3_train_v2.jsonl"},
+    {"category": "training_data", "path": "data/processed/assertions/assertion_scope_v1.jsonl"},
+    {"category": "training_data", "path": "data/processed/assertions/independent_dev_v1.jsonl"},
+    {"category": "training_data", "path": "data/processed/reranker/phase5_kb_pairs_v1.jsonl"},
+
+    {"category": "knowledge_source", "glob": "data/external/icd10/**/*"},
+    {"category": "knowledge_source", "glob": "data/external/rxnorm/**/*"},
+    {"category": "evidence", "path": "logs/phase3_distilmbert_v3_ablation.json"},
+    {"category": "evidence", "path": "logs/phase4_assertion_ablation_v2.json"},
+    {"category": "evidence", "path": "logs/phase5_distilmbert_v1.json"},
+    {"category": "evidence", "path": "logs/phase5_promotion_decision_v1.json"},
+    {"category": "evidence", "path": "logs/dev_phase6_evaluation_v1.json"},
+    {"category": "evidence", "path": "logs/dev_phase6_runtime_v1.json"}
+  ]
+}

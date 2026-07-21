@@ -1,0 +1,38 @@
+{
+  "experiment_name": "phase4-distilmbert-v2-entity-marker-unfrozen",
+  "initial_model_dir": "models/assertion/phase4-distilmbert-v1",
+  "train_sources": [
+    {
+      "path": "data/processed/assertions/synthetic_train_v1.jsonl",
+      "max_samples": 300
+    },
+    {
+      "path": "data/processed/assertions/phase3_train_v2.jsonl",
+      "max_samples": 300
+    },
+    {
+      "path": "data/processed/assertions/assertion_scope_v1.jsonl",
+      "max_samples": 1800
+    }
+  ],
+  "dev_samples": "data/processed/assertions/independent_dev_v1.jsonl",
+  "output_dir": "models/assertion/phase4-distilmbert-v2",
+  "max_length": 256,
+  "left_chars": 220,
+  "right_chars": 220,
+  "seed": 20260720,
+  "epochs": 1,
+  "train_batch_size": 16,
+  "eval_batch_size": 16,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "gradient_clip_norm": 1.0,
+  "early_stopping_patience": 2,
+  "positive_weight_cap": 6.0,
+  "threshold_grid": [0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75],
+  "freeze_embeddings": false,
+  "freeze_encoder_layers": 3,
+  "device": "auto"
+}
